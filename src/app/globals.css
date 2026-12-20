@@ -342,3 +342,21 @@ h1{font-size:26px;letter-spacing:-.85px;line-height:1.13;font-weight:770}.subtit
   .popover, .nav-shade, .toast, .map-loading, .refresh-top[aria-busy=true] svg, .skeleton-layout > * { animation: none; }
   .button:active, .uv-control-icon:active { transform: none; }
 }
+
+.portfolio-return {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-bottom: 12px;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--text);
+  background: var(--surface);
+  font-size: 14px;
+  font-weight: 650;
+  text-decoration: none;
+}
+.portfolio-return:hover { text-decoration: underline; }
+.portfolio-return:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }

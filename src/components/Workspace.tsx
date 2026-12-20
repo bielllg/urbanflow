@@ -270,6 +270,7 @@ export default function Workspace({page,initialDashboard}:{page:PageId;initialDa
     </aside>
 
     <main id="main" className="workspace" tabIndex={-1} inert={mobile}>
+      <a className="portfolio-return" href="https://portfolio-dados-livid.vercel.app/#abrir-urbanflow"><span aria-hidden="true">←</span> Voltar ao portfólio</a>
       <header className="topbar">
         <div className="heading">
           <button ref={opener} className="button icon mobile-menu" aria-label="Abrir navegação" aria-expanded={mobile} aria-controls="main-navigation" onClick={openMobile}><Menu size={20}/></button>
